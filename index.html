@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>कलाCTIVE - Handmade Shop</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #F5EBDD;
+            font-family: Arial;
+        }
+
+        header {
+            background-color: white;
+            padding: 10px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        img {
+            width: 140px;
+            height: 100px;
+            object-fit: contain;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #5A3020;
+            font-size: 18px;
+            margin-left: 25px;
+        }
+
+        nav a:hover {
+            color: #C07832;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <img src=""C:\Users\om\OneDrive\Desktop\tec project\Handmade Artisan Market Emblem.png"" alt="कलाCTIVE Logo">
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#collection">Collection</a>
+            <a href="#shop">Shop</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+
+    </header>
+
+    
+<h2 align="center">Explore Our Categories</h2>
+
+<style>
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.category {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.category img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.category h3 {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    color: white;
+    background: rgba(0,0,0,0.6);
+    padding: 10px 0;
+}
+
+.category:hover img {
+    transform: scale(1.1);
+}
+
+.category:hover h3 {
+    background: #9C6848;
+}
+</style>
+
+<div class="grid">
+
+    <a href="jewellery.html" class="category">
+        <img src="C:\Users\om\OneDrive\Desktop\tec project\Traditional Indian Crafts.jpeg">
+        <h3>Traditional Indian Crafts</h3>
+    </a>
+
+    <a href="decor.html" class="category">
+        <img src="decor.jpg">
+        <h3>Home Decor</h3>
+    </a>
+
+    <a href="bags.html" class="category">
+        <img src="bags.jpg">
+        <h3>Handmade Bags</h3>
+    </a>
+
+    <a href="paintings.html" class="category">
+        <img src="paintings.jpg">
+        <h3>Paintings</h3>
+    </a>
+
+    <a href="candles.html" class="category">
+        <img src="candles.jpg">
+        <h3>Candles</h3>
+    </a>
+
+    <a href="pottery.html" class="category">
+        <img src="pottery.jpg">
+        <h3>Pottery</h3>
+    </a>
+
+</div>
+
+</body>
+</html>
