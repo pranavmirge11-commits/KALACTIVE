@@ -1,104 +1,67 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>कलाCTIVE - Handmade Shop</title>
-
-    <style>
-        body {
-            margin: 0;
-            background-color: #F5EBDD;
-            font-family: Arial;
-        }
-
-        .about {
-            background-color: #E8D2BA;
-            margin: 30px 20px;
-            padding: 35px;
-            text-align: center;
-            border-radius: 12px;
-        }
-
-        .about h2 {
-            color: #5A3020;
-            margin-top: 0;
-            font-size: 28px;
-        }
-
-        .about p {
-            color: #5A3020;
-            font-size: 17px;
-            line-height: 1.8;
-            max-width: 850px;
-            margin: auto;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>कलाCTIVE - Handmade Shop</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+<body>
 
-   <!--header-->
-   <div id="header-placeholder"></div>
+  <div id="header-placeholder"></div>
 
-         <!-- About Us -->
+  <section class="hero" id="home">
+    <h1>Where Indian Creativity Meets Modern Elegance</h1>
+    <p>
+      Welcome to कलाCTIVE – a world where creativity, culture, and craftsmanship come together to celebrate handmade creations and independent artisans.
+    </p>
+    <a href="collection.html" class="btn">Explore Our Collection</a>
+  </section>
 
-        <div class="about" id="about">
+  <section class="section" id="about">
+    <h2 class="section-title">About कलाCTIVE</h2>
+    <p class="section-subtitle">
+      Kalaactive is more than just an online marketplace; it is a platform dedicated to celebrating the beauty of handmade creations and the talent of independent artists and artisans.
+    </p>
 
-            <h2>About कलाCTIVE</h2>
-
-            <p>
-                About Kalaactive
-
-Where Indian Creativity Meets Modern Elegance
-
-Welcome to Kalaactive – a world where creativity, culture, and craftsmanship come together.
-
-Kalaactive is more than just an online marketplace; it is a platform dedicated to celebrating the beauty of handmade creations and the talent of independent artists and artisans. We bring together unique artworks, traditional Indian crafts, handmade jewellery, home décor, fashion, personalised gifts, and much more under one roof.
-
-Our mission is to give talented creators a platform to showcase their skills, share their stories, and connect with people who appreciate the beauty of handmade products.
-
-Our Mission
-
-To empower handmade creators by providing them with a platform to showcase, promote, and grow their creative businesses while preserving India's rich artistic heritage.
-
-Our Vision
-
-To become a trusted destination where traditional craftsmanship meets modern creativity, connecting talented creators with customers across the world.
-
-What Makes Us Special?
-
-- Made with Creativity: Every creation reflects imagination, passion, and individuality.
-- Celebrating Indian Heritage: Promoting traditional Indian art, culture, and craftsmanship.
-- Supporting Creators: Helping independent artists and artisans reach a wider audience.
-- Unique Collections: Discovering products that bring originality and personality to everyday life.
-
-Our Belief
-
-We believe every handmade creation has a story, every artist has a talent, and every piece of art deserves appreciation.
-
-Kalaactive – Celebrate Art. Support Creators. Preserve Creativity.
-            </p>
-
-        </div>
-
+    <div class="two-col-grid">
+      <div class="info-card">
+        <h3>Our Mission</h3>
+        <p>
+          To empower handmade creators by providing them with a platform to showcase, promote, and grow their creative businesses while preserving India's rich artistic heritage.
+        </p>
+      </div>
+      <div class="info-card">
+        <h3>Our Vision</h3>
+        <p>
+          To become a trusted destination where traditional craftsmanship meets modern creativity, connecting talented creators with customers across the world.
+        </p>
+      </div>
     </div>
-   <!--footer-->
-     <div id="footer-placeholder"></div>
 
-  <script>
-    fetch('header-footer.html')
-      .then(response => response.text())
-      .then(html => {
-        const parser = new DOMParser();
-        const doc = parser.parseFromString(html, 'text/html');
+    <h2 class="section-title">What Makes Us Special?</h2>
+    <div class="cards-grid">
+      <div class="info-card">
+        <h3>Made with Creativity</h3>
+        <p>Every creation reflects imagination, passion, and individuality.</p>
+      </div>
+      <div class="info-card">
+        <h3>Celebrating Indian Heritage</h3>
+        <p>Promoting traditional Indian art, culture, and craftsmanship.</p>
+      </div>
+      <div class="info-card">
+        <h3>Supporting Creators</h3>
+        <p>Helping independent artists and artisans reach a wider audience.</p>
+      </div>
+      <div class="info-card">
+        <h3>Unique Collections</h3>
+        <p>Discovering products that bring originality and personality to everyday life.</p>
+      </div>
+    </div>
+  </section>
 
-        document.getElementById('header-placeholder').innerHTML =
-          doc.getElementById('shared-header').innerHTML;
+  <div id="footer-placeholder"></div>
 
-        document.getElementById('footer-placeholder').innerHTML =
-          doc.getElementById('shared-footer').innerHTML;
-      });
-  </script>
-
+  <script src="header-footer.js"></script>
 </body>
 </html>
-      
-
-   
