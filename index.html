@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>कलाCTIVE - Handmade Shop</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #F5EBDD;
+            font-family: Arial;
+        }
+
+        .about {
+            background-color: #E8D2BA;
+            margin: 30px 20px;
+            padding: 35px;
+            text-align: center;
+            border-radius: 12px;
+        }
+
+        .about h2 {
+            color: #5A3020;
+            margin-top: 0;
+            font-size: 28px;
+        }
+
+        .about p {
+            color: #5A3020;
+            font-size: 17px;
+            line-height: 1.8;
+            max-width: 850px;
+            margin: auto;
+        }
+    </style>
+</head>
+
+   <!--header-->
+   <div id="header-placeholder"></div>
+
+         <!-- About Us -->
+
+        <div class="about" id="about">
+
+            <h2>About कलाCTIVE</h2>
+
+            <p>
+                About Kalaactive
+
+Where Indian Creativity Meets Modern Elegance
+
+Welcome to Kalaactive – a world where creativity, culture, and craftsmanship come together.
+
+Kalaactive is more than just an online marketplace; it is a platform dedicated to celebrating the beauty of handmade creations and the talent of independent artists and artisans. We bring together unique artworks, traditional Indian crafts, handmade jewellery, home décor, fashion, personalised gifts, and much more under one roof.
+
+Our mission is to give talented creators a platform to showcase their skills, share their stories, and connect with people who appreciate the beauty of handmade products.
+
+Our Mission
+
+To empower handmade creators by providing them with a platform to showcase, promote, and grow their creative businesses while preserving India's rich artistic heritage.
+
+Our Vision
+
+To become a trusted destination where traditional craftsmanship meets modern creativity, connecting talented creators with customers across the world.
+
+What Makes Us Special?
+
+- Made with Creativity: Every creation reflects imagination, passion, and individuality.
+- Celebrating Indian Heritage: Promoting traditional Indian art, culture, and craftsmanship.
+- Supporting Creators: Helping independent artists and artisans reach a wider audience.
+- Unique Collections: Discovering products that bring originality and personality to everyday life.
+
+Our Belief
+
+We believe every handmade creation has a story, every artist has a talent, and every piece of art deserves appreciation.
+
+Kalaactive – Celebrate Art. Support Creators. Preserve Creativity.
+            </p>
+
+        </div>
+
+    </div>
+   <!--footer-->
+     <div id="footer-placeholder"></div>
+
+  <script>
+    fetch('header-footer.html')
+      .then(response => response.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, 'text/html');
+
+        document.getElementById('header-placeholder').innerHTML =
+          doc.getElementById('shared-header').innerHTML;
+
+        document.getElementById('footer-placeholder').innerHTML =
+          doc.getElementById('shared-footer').innerHTML;
+      });
+  </script>
+
+</body>
+</html>
+      
+
+   
