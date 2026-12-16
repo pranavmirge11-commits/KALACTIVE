@@ -4,48 +4,13 @@
     <title>कलाCTIVE - collection</title>
 
     <style>
-      body {
+        body {
             margin: 0;
             background-color: #F5EBDD;
             font-family: Arial;
         }
-
-        header {
-            background-color: white;
-            padding: 10px 30px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            width: 140px;
-            height: 60px;
-            object-fit: contain;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: #5A3020;
-            font-size: 18px;
-            margin-left: 25px;
-            cursor: pointer;
-        }
-
-        nav a:hover {
-            color: #C07832;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        h2 {
-            color: #5A3020;
-            margin-top: 30px;
-        }
-
-        .grid {
+   
+         .grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 20px;
@@ -84,61 +49,70 @@
             background: #9C6848;
         }
 
-        .about {
-            background-color: #E8D2BA;
-            margin: 30px 20px;
-            padding: 35px;
-            text-align: center;
-            border-radius: 12px;
-        }
+     </style>
+</head>
 
-        .about h2 {
-            color: #5A3020;
-            margin-top: 0;
-            font-size: 28px;
-        }
+<body>
 
-        .about p {
-            color: #5A3020;
-            font-size: 17px;
-            line-height: 1.8;
-            max-width: 850px;
-            margin: auto;
-        }
+  <!--Header-->
 
+   <div id="header-placeholder"></div>
 
-<div class="grid">
+     <div class="grid">
 
-    <a href="jewellery.html" class="category">
-        <img src="C:\Users\om\OneDrive\Desktop\tec project\Traditional Indian Crafts.jpeg">
-        <h3>Traditional Indian Crafts</h3>
-    </a>
+            <a href="C:\Users\mirge\Downloads\TEC mini project\Traditional Indian Crafts folder\traditonal.html"  class="category">
+                <img src="C:\Users\mirge\Downloads\TEC mini project\Traditional Indian Crafts.jpeg">
+                <h3>Traditional Indian Crafts</h3>
+            </a>
 
-    <a href="decor.html" class="category">
-        <img src="decor.jpg">
-        <h3>Home Decor</h3>
-    </a>
+            <a href="C:\Users\mirge\Downloads\TEC mini project\Home Décor & Living\decor.html" class="category" class="category">
+                <img src="C:\Users\mirge\Downloads\TEC mini project\Home Décor & Living.jpeg">
+                <h3>Home Décor & Living</h3>
+            </a>
 
-    <a href="bags.html" class="category">
-        <img src="bags.jpg">
-        <h3>Handmade Bags</h3>
-    </a>
+            <a href="C:\Users\mirge\Downloads\TEC mini project\Handmade Fashion\handmade.html" class="category">
+                <img src="C:\Users\mirge\Downloads\TEC mini project\Handmade Fashion.jpeg">
+                <h3>Handmade Fashion</h3>
+            </a>
 
-    <a href="paintings.html" class="category">
-        <img src="paintings.jpg">
-        <h3>Paintings</h3>
-    </a>
+            <a href="paintings.html" class="category">
+                <img src="C:\Users\mirge\Downloads\TEC mini project\Art & Paintings.jpeg">
+                <h3>Art & Paintings</h3>
+            </a>
 
-    <a href="candles.html" class="category">
-        <img src="candles.jpg">
-        <h3>Candles</h3>
-    </a>
+            <a href="C:\Users\mirge\Downloads\TEC mini project\Jewellery & Accessories\Jewellery.html" class="category" class="category">
+                <img src="C:\Users\mirge\Downloads\TEC mini project\Jewellery & Accessories.jpeg">
+                <h3>Jewellery & Accessories</h3>
+            </a>
 
-    <a href="pottery.html" class="category">
-        <img src="pottery.jpg">
-        <h3>Pottery</h3>
-    </a>
+            <a href="C:\Users\mirge\Downloads\TEC mini project\Stationery & Paper Crafts\paper.html" class="category" class="category">
+                <img src="C:\Users\mirge\Downloads\TEC mini project\Stationery & Paper Crafts.jpeg">
+                <h3>Stationery & Paper Crafts</h3>
+            </a>
 
-</div>
+        </div>
+
+      <!--footer-->
+     <div id="footer-placeholder"></div>
+
+  <script>
+    fetch('header-footer.html')
+      .then(response => response.text())
+      .then(html => {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, 'text/html');
+
+        document.getElementById('header-placeholder').innerHTML =
+          doc.getElementById('shared-header').innerHTML;
+
+        document.getElementById('footer-placeholder').innerHTML =
+          doc.getElementById('shared-footer').innerHTML;
+      });
+  </script>
+
 </body>
-      </html>
+</html>
+
+
+
+
