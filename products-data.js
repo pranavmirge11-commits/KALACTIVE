@@ -2,14 +2,14 @@ const storeData = {
   crafts: {
     title: "Traditional Indian Crafts",
     products: [
-      { name: "Terracotta Handpainted Vase", price: "₹499", image: "img/crafts-1.jpg" },
-      { name: "Brass Dhokra Tribal Figurine", price: "₹899", image: "img/crafts-2.jpg" },
-      { name: "Madhubani Wooden Coaster Set", price: "₹399", image: "img/crafts-3.jpg" },
-      { name: "Blue Pottery Decorative Plate", price: "₹749", image: "img/crafts-4.jpg" },
-      { name: "Bamboo Handwoven Storage Basket", price: "₹549", image: "img/crafts-5.jpg" },
-      { name: "Channapatna Wooden Toy Set", price: "₹649", image: "img/crafts-6.jpg" },
-      { name: "Kutch Embroidered Wall Hanging", price: "₹1,199", image: "img/crafts-7.jpg" },
-      { name: "Bidriware Engraved Jewelry Box", price: "₹1,499", image: "img/crafts-8.jpg" }
+      { name: "Terracotta Handpainted Vase", price: "₹499", image: "img/timg.1.png" },
+      { name: "Brass Dhokra Tribal Figurine", price: "₹899", image: "img/timg.2.png" },
+      { name: "Madhubani Wooden Coaster Set", price: "₹399", image: "img/timg.3.png" },
+      { name: "Blue Pottery Decorative Plate", price: "₹749", image: "img/timg.4.png" },
+      { name: "Bamboo Handwoven Storage Basket", price: "₹549", image: "img/timg.5.png" },
+      { name: "Channapatna Wooden Toy Set", price: "₹649", image: "img/timg.6.png" },
+      { name: "Kutch Embroidered Wall Hanging", price: "₹1,199", image: "img/timg.7.png" },
+      { name: "Bidriware Engraved Jewelry Box", price: "₹1,499", image: "img/timg.8.png" }
     ]
   },
   decor: {
