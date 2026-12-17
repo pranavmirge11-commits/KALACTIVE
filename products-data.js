@@ -15,14 +15,14 @@ const storeData = {
   decor: {
     title: "Home Décor & Living",
     products: [
-      { name: "Macrame Boho Wall Tapestry", price: "₹699", image: "img/decor-1.jpg" },
-      { name: "Hand-Poured Soy Wax Urli Candle", price: "₹449", image: "img/decor-2.jpg" },
-      { name: "Block-Printed Cotton Cushion Cover", price: "₹349", image: "img/decor-3.jpg" },
-      { name: "Brass Peacock Diya Stand", price: "₹799", image: "img/decor-4.jpg" },
-      { name: "Rattan Cane Table Lamp", price: "₹1,299", image: "img/decor-5.jpg" },
-      { name: "Handloom Table Runner", price: "₹599", image: "img/decor-6.jpg" },
-      { name: "Ceramic Planter Pot", price: "₹499", image: "img/decor-7.jpg" },
-      { name: "Rajasthani Puppet Door Toran", price: "₹399", image: "img/decor-8.jpg" }
+      { name: "Macrame Boho Wall Tapestry", price: "₹699", image: "img/dimg.1.png" },
+      { name: "Hand-Poured Soy Wax Urli Candle", price: "₹449", image: "img/dimg.2.png" },
+      { name: "Block-Printed Cotton Cushion Cover", price: "₹349", image: "img/dimg.3.png" },
+      { name: "Brass Peacock Diya Stand", price: "₹799", image: "img/dimg.4.png" },
+      { name: "Rattan Cane Table Lamp", price: "₹1,299", image: "img/dimg.5.png" },
+      { name: "Handloom Table Runner", price: "₹599", image: "img/dimg.6.png" },
+      { name: "Ceramic Planter Pot", price: "₹499", image: "img/dimg.7.png" },
+      { name: "Rajasthani Puppet Door Toran", price: "₹399", image: "img/dimg.8.png" }
     ]
   },
   fashion: {
