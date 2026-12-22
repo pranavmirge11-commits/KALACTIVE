@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>कलाCTIVE - Handmade Fashion</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+      padding: 30px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 28px;
+    }
+
+    /* 2 columns on desktop */
+    .product-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    /* Card layout */
+    .product-card {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      display: flex;
+      overflow: hidden;
+    }
+
+    .product-card:hover {
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .product-image {
+      width: 180px;
+      min-height: 190px;
+      object-fit: cover;
+      background-color: #ddd;
+    }
+
+    .product-content {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+
+    .product-title {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .product-desc {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.4;
+      margin-bottom: 15px;
+    }
+
+    .product-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 12px;
+      border-top: 1px solid #eee;
+    }
+
+    .product-price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #111;
+    }
+
+    .buy-btn {
+      background-color: #2563eb;
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .buy-btn:hover {
+      background-color: #1d4ed8;
+    }
+
+    /* Tablet view: 1 column */
+    @media (max-width: 1024px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+        max-width: 700px;
+        margin: 0 auto;
+      }
+    }
+
+    /* Mobile view: stack image on top */
+    @media (max-width: 540px) {
+      .product-card {
+        flex-direction: column;
+      }
+
+      .product-image {
+        width: 100%;
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <p style="margin-bottom:16px"><a href="../collection.html">Back to all categories</a></p>
+    <h1>Handmade Fashion</h1>
+
+    <div class="product-grid">
+      
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="../img/himg%20(1).png" alt="bag" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Handmade Macrame Sling Bag</h2>
+            <p class="product-desc">Add a charming boho touch to your everyday look with this handcrafted cotton macrame sling bag, featuring a textured woven pattern and decorative tassel detailing in a versatile beige shade. Compact yet practical with a secure zipper closure, this lightweight crossbody effortlessly carries your daily essentials while pairing beautifully with casual or ethnic outfits.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹278</span>
+           <a href="https://www.flipkart.com/kaahira-beige-sling-bag-handmade-macrame/p/itm8af76c23610bc?pid=SLBHRUYBXNH5YGNM&marketplace=FLIPKART&lid=LSTSLBHRUYBXNH5YGNM9W9DYL&fm=eyJ3dHAiOiJhdGxhc19wcm9kdWN0X3N1bW1hcnlfZ3JpZF9saWZlc3R5bGVfdjIiLCJwcnB0Ijoic3AifQ%3D%3D&pageUID=1797102661815" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="../img/himg%20(2).png" alt="scarf" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Self Design Pure Wool Girls Maroon Scarf</h2>
+            <p class="product-desc">Stay cozy in style with this pure wool girls' scarf, featuring a classic self-design texture in a rich maroon hue. Soft, warm, and sized for a versatile fit, it’s the perfect everyday winter accessory to elevate any chilly-weather outfit.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹351</span>
+            <a href="https://www.flipkart.com/loveandloopby-mk-self-design-pure-wool-girls-scarf/p/itm3d18fb9eee358?pid=SCFHHZ3WHGQMMHWJ&marketplace=FLIPKART&lid=LSTSCFHHZ3WHGQMMHWJP11LSP&fm=eyJ3dHAiOiJhdGxhc19wcm9kdWN0X3N1bW1hcnlfZ3JpZF9saWZlc3R5bGVfdjIiLCJwcnB0Ijoic3AifQ%3D%3D&pageUID=1797102022279" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="../img/himg%20(3).png" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Handcarved Saddle Leather Sling Bag</h2>
+            <p class="product-desc">A compact, vintage-style crossbody bag hand-tooled from genuine leather by Pondicherry artisans with a main compartment and inner pocket.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹2,100</span>
+            <a href="https://alikacrafts.com/products/handcarved-saddle-leather-sling-bag?variant=44277263991041&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E963nuu6zmPltFbpDN2c1Wsh45NwC0XjH3lwtuV0vszrtJFt2BrOaSSM" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <img src="../img/himg%20(4).png" alt="tote-bag" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Handcrafted Cotton Tote Bag</h2>
+            <p class="product-desc">A roomy everyday work and travel tote handwoven from natural jute and pure cotton in Uttarakhand with a secure zipper closure.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹550</span>
+            <a href="https://kriticrafts.com/shop/handcrafted-bags/tote-bags/handcrafted-cotton-tote-bag-handloom-jute-pure-cotton/?attribute_pa_color=black-color&srsltid=AY6E960ezGu9luYQiu_cGfxLUfD9DxHv0EmQHIhdx3E9vppjdrHjz31P6Oo" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card">
+        <img src="../img/himg%20(5).png" alt="bag" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Hand-Beaded Checkerboard Mini Potli Bag with Sequin Accents</h2>
+            <p class="product-desc">Add a touch of radiant luxury to your ensemble with our Champagne & Gold Checkerboard Mini Potli Bag. This masterfully handcrafted evening pouch features a unique geometric mosaic of shimmering sequins and intricate beadwork. The warm champagne tones and metallic gold accents create a sophisticated palette that perfectly complements both traditional festive wear and modern evening gowns.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹1,499</span>
+            <a href="https://butterflybags.in/products/hand-beaded-checkerboard-potli-bag-with-sequin-accents" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-card">
+        <img src="../img/himg%20(6).png" alt="vintage-wallet" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Vintage Leather Wallet & Belt Set</h2>
+            <p class="product-desc">A slim bi-fold genuine leather wallet paired with a reversible black-and-brown hand-carved leather belt.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹1,519</span>
+            <a href="https://celticindia.com/products/vintage-leather-wallet-belt-set?variant=50658738536733" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="product-card">
+        <img src="../img/himg%20(7).png" alt="handbag" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Harmony Sashiko Wallet</h2>
+            <p class="product-desc">A compact, hand-stitched utility pouch crafted from upcycled denim and cotton scraps using traditional Japanese Sashiko embroidery</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹1,800</span>
+            <a href="https://brownliving.in/products/harmony-sashiko-wallet?variant=42040757190831&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_adgroup=&utm_network=g&utm_matchtype=&utm_device=c&utm_placement=&utm_Adposition=&utm_location=9304077&utm_Sitelink=&utm_source=google&utm_medium=cpc&utm_campaign=&utm_term=&utm_content=820508243939&hsa_acc=2081434419&hsa_cam=24127837882&hsa_grp=202979149190&hsa_ad=820508243939&hsa_src=g&hsa_tgt=pla-1946674943947&hsa_kw=&hsa_mt=&utm_adgroup=&utm_network=g&utm_matchtype=&utm_device=c&utm_placement=&utm_Adposition=&utm_location=9304077&utm_Sitelink=&utm_source=google&utm_medium=cpc&utm_campaign=&utm_term=&utm_content=820508243939&hsa_acc=2081434419&hsa_cam=24127837882&hsa_grp=202979149190&hsa_ad=820508243939&hsa_src=g&hsa_tgt=pla-1946674943947&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=24127837882&gbraid=0AAAAACxQ3YearDJqRlAixtymyAKwhUoit&gclid=CjwKCAiA_vPYBhA4EiwAiexW8oNX5P5xzlkXDADOhElNclV4eZDEPY93p0sSfbZcAuYoJSOgJV_PAhoCb8MQAvD_BwE" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="product-card">
+        <img src="../img/himg%20(8).png" alt="sandel" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Ivory Hand- embroidered Sequin Mojari</h2>
+            <p class="product-desc">Festive 100% silk mojaris decorated by hand with delicate floral embroidery, lattice patterns, and subtle sequins.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹4,999</span>
+            <a href="https://www.tasva.com/p/ivory-hand-embroidered-sequin-mojari-1269433.html?size=6&srsltid=AYCX9vJ9WLJJUm4JB6otx8kI-YgOu6eRAMPszhAzP6JbpVzLcdUiWSLdKEc" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

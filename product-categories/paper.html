@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>कलाCTIVE - Stationery & Paper Crafts</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+      padding: 30px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 28px;
+    }
+
+    /* 2 columns on desktop */
+    .product-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    /* Card layout */
+    .product-card {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      display: flex;
+      overflow: hidden;
+    }
+
+    .product-card:hover {
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .product-image {
+      width: 180px;
+      min-height: 190px;
+      object-fit: cover;
+      background-color: #ddd;
+    }
+
+    .product-content {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+
+    .product-title {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .product-desc {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.4;
+      margin-bottom: 15px;
+    }
+
+    .product-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 12px;
+      border-top: 1px solid #eee;
+    }
+
+    .product-price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #111;
+    }
+
+    .buy-btn {
+      background-color: #2563eb;
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .buy-btn:hover {
+      background-color: #1d4ed8;
+    }
+
+    /* Tablet view: 1 column */
+    @media (max-width: 1024px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+        max-width: 700px;
+        margin: 0 auto;
+      }
+    }
+
+    /* Mobile view: stack image on top */
+    @media (max-width: 540px) {
+      .product-card {
+        flex-direction: column;
+      }
+
+      .product-image {
+        width: 100%;
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <p style="margin-bottom:16px"><a href="../collection.html">Back to all categories</a></p>
+    <h1>Stationery & Paper Crafts</h1>
+
+    <div class="product-grid">
+      
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="../img/pimg.1.png" alt="Handcrafted Wooden Boat Showpiece" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Handcrafted Wooden Boat Showpiece</h2>
+            <p class="product-desc">The DeCorio Handcrafted Wooden Boat Showpiece is a miniature decorative accent inspired by traditional Bengali peacock boats (Mayurpankhi Nouka), featuring a hand-painted pink and multicolor matte finish</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹189</span>
+            <a href=https://www.flipkart.com/decorio-handcrafted-wooden-boat-showpiece-living-room-table-decor-gifting-decorative-4-cm/p/itm228e1fd2fa4a0?pid=SHIHSH3ZF66YJYSM&lid=LSTSHIHSH3ZF66YJYSMDN2NFR&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJhdGxhc19wcm9kdWN0X3N1bW1hcnlfZ3JpZF9iZWF1dHlfdjIiLCJwcnB0Ijoic3AifQ==&ctx=eyJkZWxpdmVyZWRCeSI6IjE3OTczODk5NjA3MTYiLCJkaXNwbGF5UHJpY2UiOiIxODkifQ==&_refId=&_appId=WA class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="../img/pimg.2.png" alt="Minimalist Smart Watch" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Recycled Newspaper Waste Paper Basket: Office Decor</h2>
+            <p class="product-desc">Handcrafted from 100% recycled newspaper by a social enterprise in Sri Lanka, this vibrant waste paper basket adds an eco-friendly pop of color to any home or office. Measuring 20 x 20 x 18 cm, each durable, one-of-a-kind bin doubles as a stylish storage basket while helping reduce global waste.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹ 2,991	</span>
+            <a href=https://www.etsy.com/in-en/listing/715229098/recycled-newspaper-waste-paper-basket?ls=s&ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=newspaper+basket&ref=sr_gallery-1-2&sr_prefetch=1&pf_from=market&etp=1&sts=1&content_source=ab9829f7-fa55-476d-9ba4-2656ba1125e3%253ALT938f1590d8ab7c3d83a4e3e0d9a236af81fd1057&organic_search_click=1&logging_key=ab9829f7-fa55-476d-9ba4-2656ba1125e3%3ALT938f1590d8ab7c3d83a4e3e0d9a236af81fd1057 class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="../img/pimg.3.png" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">MDF Pen stand Elephant</h2>
+            <p class="product-desc">Craft a charming, custom desk organizer with the PAPERICIOUS Pre-Marked Elephant MDF Pen Stand, precision laser-cut from 2.5mm Pine MDF for effortless painting, decoupage, and DIY decor.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹109</span>
+            <a href="https://papericious.com/products/mdf-pen-stand-elephant" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <img src="../img/pimg.4.jpg" alt="Polarized Sunglasses" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">nique and Beautiful Handmade Paper Pen Cup</h2>
+            <p class="product-desc">Add a touch of eco-friendly charm to your workspace with this handcrafted, 3-in-1 foldable paper desk organizer featuring a vibrant magenta block-print leaf design. Lightweight yet versatile, its three spacious compartments neatly hold stationery or makeup brushes while keeping your table clutter-free.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹499</span>
+            <a href="https://www.amazon.in/Unique-Beautiful-Handmade-Organizer-Utility/dp/B07SQLLB44" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card">
+       <img src="../img/pimg.5.jpg" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Large Rose Giant Paper Flowers</h2>
+            <p class="product-desc">Elevate your event decor with this 40 cm handcrafted giant crepe paper rose, perfect for creating eye-catching backdrops at weddings, birthdays, and baby showers. Lightweight and reusable, this DIY wall decoration includes an easy-to-follow video tutorial for effortless assembly</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹299</span>
+            <a href="https://www.amazon.in/dp/B0HCPDZFPZ?lv=shuf&social_share=cm_sw_r_cso_wa_apan_dp_NEHEBAV9PBMTZWN89HHM&channelId=704&ref_=cm_sw_r_cso_wa_apan_dp_NEHEBAV9PBMTZWN89HHM&plpRedirect=mhFallback&th=1" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-card">
+        <img src="../img/pimg.6.png" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Four Seasons Tree of Life Quilling Art, Nature Inspired Paper Wall Decor</h2>
+            <p class="product-desc">Bring nature indoors with this handcrafted Four Seasons Tree of Life Quilling Art, intricately rolled and shaped from premium paper to depict vibrant foliage transitioning through every season. Framed and ready to hang at 25 × 25 cm, this lightweight, textured piece makes a striking focal point or thoughtful gift for any room.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹ 5,032</span>
+            <a href="https://www.etsy.com/in-en/listing/4515061097/four-seasons-tree-of-life-quilling-art?ref=share_v4_lx" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+  
+       <!-- Product 7 -->
+      <div class="product-card">
+        <img src="../img/pimg.7.png" alt="Wireless Headphones" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Pop Up Box Birthday Card</h2>
+            <p class="product-desc">Crafted from sturdy cardstock, this Pop Up Box Birthday Card unfolds into a festive 3D display of a birthday cake, gift boxes, and confetti to surprise the recipient. Custom-made to order, this interactive greeting card doubles as a memorable keepsake for any birthday celebration.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹349</span>
+            <a href="https://thecraftgallery.in/products/the-craft-gallery-pop-up-box-birthday-card" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="product-card">
+        <img src="../img/pimg.8.png" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Christmas Rosehip Stars Printable, 3D Paper Star Ornaments, DIY Christmas Decorations, Folk Botanical Holiday Craft</h2>
+            <p class="product-desc">Craft your own festive decor with these Christmas Rosehip Stars Printable 3D Ornaments, featuring folk botanical designs ready for instant download. Suitable for both hand-cutting and Cricut machines, this beginner-friendly kit includes step-by-step instructions to create charming holiday decorations with family or friends.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹185</span>
+            <a href="https://www.etsy.com/in-en/listing/4611972459/christmas-rosehip-stars-printable-3d?ls=s&ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=craft+paper+stationery&ref=sr_gallery-1-2&sr_prefetch=1&pf_from=market&pro=1&sts=1&dd=1&content_source=e32e094a-5b2b-45ef-9020-cc114d011608%253ALT9ca09cc7a68ffc22c7c3056119e3fba98ee1da26&organic_search_click=1&logging_key=e32e094a-5b2b-45ef-9020-cc114d011608%3ALT9ca09cc7a68ffc22c7c3056119e3fba98ee1da26" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>कलाCTIVE - Home Décor & Living</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+      padding: 30px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 28px;
+    }
+
+    /* 2 columns on desktop */
+    .product-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    /* Card layout */
+    .product-card {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      display: flex;
+      overflow: hidden;
+    }
+
+    .product-card:hover {
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .product-image {
+      width: 180px;
+      min-height: 190px;
+      object-fit: cover;
+      background-color: #ddd;
+    }
+
+    .product-content {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+
+    .product-title {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .product-desc {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.4;
+      margin-bottom: 15px;
+    }
+
+    .product-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 12px;
+      border-top: 1px solid #eee;
+    }
+
+    .product-price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #111;
+    }
+
+    .buy-btn {
+      background-color: #2563eb;
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .buy-btn:hover {
+      background-color: #1d4ed8;
+    }
+
+    /* Tablet view: 1 column */
+    @media (max-width: 1024px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+        max-width: 700px;
+        margin: 0 auto;
+      }
+    }
+
+    /* Mobile view: stack image on top */
+    @media (max-width: 540px) {
+      .product-card {
+        flex-direction: column;
+      }
+
+      .product-image {
+        width: 100%;
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <p style="margin-bottom:16px"><a href="../collection.html">Back to all categories</a></p>
+    <h1>Home Décor & Living</h1>
+
+    <div class="product-grid">
+      
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="../img/dimg.1.png" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Handmade Jute Horse Showpiece</h2>
+            <p class="product-desc">Handmade Jute Horse Showpiece Set of 2: Elevate your living space with this artisan-crafted pair of horse figurines, intricately wrapped in eco-friendly natural jute rope with vibrant red and teal accents. Blending rustic warmth with timeless Indian heritage, this lightweight duo serves as a refined statement piece for shelves, desks, or thoughtful festive gifting.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹899</span>
+           <a href="https://craftzone.in/craftzone-decorative-horse-showpiece-pair-set-of-2-rope-wrapped-animal-figurines-with-red-and-teal-details-ethnic-table-decor-for-living-room-shelf-office-and-housewarming-gifts-beige/SKU0000004840" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="../img/dimg.2.png" alt="Showpiece" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Rajasthani Musician Couple showpiece</h2>
+            <p class="product-desc">Handcrafted Metal Rajasthani Musician Couple Showpiece: Celebrate royal heritage with this 27 cm artisan-forged iron showpiece set, exquisitely hand-painted in vibrant traditional hues to capture the spirit of Rajasthani folk music. Built with a durable, glossy, rust-resistant finish, these sculptural figurines bring timeless cultural artistry to living rooms, consoles, or special celebratory gifting.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹466</span>
+            <a href="https://www.flipkart.com/jbr-art-crafts-iron-showpiece-handcrafted-metal-rajasthani-musician-couple-decorative-27-cm/p/itm998b3a753f4d4?pid=SHIHPMNSYHXZHSKP&lid=LSTSHIHPMNSYHXZHSKPAPFJKE&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJhdGxhc19wcm9kdWN0X3N1bW1hcnlfZ3JpZF9iZWF1dHlfdjIiLCJwcnB0Ijoic3AifQ==&ctx=eyJkZWxpdmVyZWRCeSI6IjE3OTc2NDkxNzcxMTciLCJkaXNwbGF5UHJpY2UiOiI0NjYifQ==&_refId=&_appId=WA" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="../img/dimg.3.png" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Handcrafted Wooden Wall Lamp with Handwoven Bamboo Shade</h2>
+            <p class="product-desc">Transform any room into a cozy sanctuary with this artisan-crafted wall lamp, pairing a solid wood mounting bracket with a handwoven bamboo shade. Its intricate honeycomb lattice casts a warm, patterned glow across your walls, bringing effortless rustic charm to bedrooms, hallways, or reading nooks</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹749</span>
+            <a href="https://craftzone.in/handcrafted-wooden-wall-lamp-with-handwoven-bamboo-shade-rustic-cylindrical-wall-lamp-boho-rattan-wall-lamp-for-bedroombalconyliving-roomoutdoor/SKU0000004836" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <img src="../img/dimg.4.png" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">The Kathputli Glow: Handcrafted Wooden Rajasthani Puppet Tealight Set</h2>
+            <p class="product-desc">Illuminate your celebrations with this charming quartet of handcrafted wooden tealight holders, inspired by traditional Rajasthani puppetry in vibrant, festive hues. Designed to cast a warm, inviting ambiance across tabletops and mantels, these folk-art accents bring joyful cultural heritage to Diwali decor, dinner parties, and thoughtful gifting.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹179</span>
+            <a href="https://www.flipkart.com/pride-store-puppet-tealight-candle-holder-home-birthday-diwali-festival-etc-decoration-wooden-4-cup-set/p/itm51e345b71cde5?pid=CTHGUAGSYVEZSVVK&lid=LSTCTHGUAGSYVEZSVVKNYWEUP&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJyZWNvIiwicHJwdCI6InBwIiwibWlkIjoicHJvZHVjdFJlY29tbWVuZGF0aW9uL3NpbWlsYXIifQ==&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjE3OSJ9&_refId=&_appId=WA" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card">
+        <img src="../img/dimg.5.png" alt="metal-frame" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title"> Elegant Metal Palm Leaf Wall Art–Nordic Style Home Décor Frame</h2>
+            <p class="product-desc">Elevate blank walls with this sculptural metal art panel, featuring delicate 3D white floral and palm-inspired motifs set within a sleek, elongated golden frame. Blending minimalist Nordic elegance with artisanal metalwork, this statement piece adds effortless depth and contemporary luxury to living rooms, hallways, or bedrooms..</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹672</span>
+            <a href="https://www.flipkart.com/urban-hamlet-elegant-metal-palm-leaf-wall-artnordic-style-home-dcor-frame/p/itm460b22ca5dd0a?pid=WDCHCZ9DQQKMZCBF&lid=LSTWDCHCZ9DQQKMZCBFFGLGNE&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJyZWNvIiwicHJwdCI6InBwIiwibWlkIjoicHJvZHVjdFJlY29tbWVuZGF0aW9uL3NpbWlsYXIifQ%3D%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjY3MiJ9&pageUID=1797141386036" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-card">
+        <img src="../img/dimg.6.png" alt="wall-scroll" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">The Tribal Tapestry: Hand-Painted & Embroidered Jute Wall Scroll</h2>
+            <p class="product-desc">Bring rich folk artistry to your walls with this 25-inch woven jute scroll, adorned with intricate hand-painted tribal motifs and delicate hand-stitched embroidery. Framed by polished wooden dowels and a sturdy hanging cord, this gallery-worthy piece adds organic warmth and cultural character to living rooms or curated gifting.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹1,806</span>
+            <a href="https://www.flipkart.com/paper-pencil-studio-handcrafted-wall-hanging-jute-scroll-decor/p/itm3b4f813945ee6?pid=WDCHQSYAZXXZRG5G&lid=LSTWDCHQSYAZXXZRG5GRLWMGX&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJhdGxhc19wcm9kdWN0X3N1bW1hcnlfZ3JpZF9iZWF1dHlfdjIiLCJwcnB0Ijoic3AifQ==&ctx=eyJkZWxpdmVyZWRCeSI6IjE3OTc0NzYzNjU3ODIiLCJkaXNwbGF5UHJpY2UiOiIxODA2In0=&_refId=&_appId=WA" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="product-card">
+        <img src="../img/dimg.7.png" alt="Wall-shelf" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Hand-Knotted Cotton Macrame & Wood Wall Shelf</h2>
+            <p class="product-desc">Elevate your vertical space with this artisan-woven wall shelf, pairing intricate off-white cotton macrame with a sturdy, natural wood plank. Ideal for showcasing trailing plants, scented candles, or cherished keepsakes, it brings effortless bohemian warmth and functional elegance to living rooms, bedrooms, or cozy nooks</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹198</span>
+            <a href="https://www.flipkart.com/hendikraft-macrame-wall-hanging-shelf-handmade-cotton-rope-wooden-floating-display/p/itm8455eb2032ed9?pid=WDCHSCJCDD4NB6FN&lid=LSTWDCHSCJCDD4NB6FN7UR16B&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJhdGxhc19pbmxpbmVfdmlzdWFsX3dpZGdldF9yZWNlbnRseV92aWV3ZWRfY2Fyb3VzZWwiLCJwcnB0Ijoic3AifQ==&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjE5OCJ9&_refId=&_appId=WA" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="product-card">
+        <img src="../img/dimg.8.png" alt="wall-art" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Sacred Wooden Nandi Wall Art</h2>
+            <p class="product-desc"> Elevate your living room or spiritual corner with this 16.5-inch hand-painted wooden Pichwai plate, framed in warm antique wood against a textured jute backdrop. Adorned with intricate lotus motifs symbolizing purity and prosperity, this collector's piece brings timeless Rajasthani devotion and gallery-worthy elegance to modern or classic interiors.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹16,500</span>
+            <a href="https://yellowverandah.in/products/sacred-wooden-nandi-wall-art?pr_prod_strat=similar&pr_rec_id=752bb53fe&pr_rec_pid=9414571589891&pr_ref_pid=9312100417795&pr_request_id=164b4fa5-e1e9-4e9e-8609-2794cea9cb7a-1797142465&pr_seq=uniform" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
