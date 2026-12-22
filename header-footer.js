@@ -39,7 +39,7 @@ document.getElementById('footer-placeholder').innerHTML = `
       <div class="contact">
         <h3>Contact Us</h3>
         <p>Email: support@callactive.com</p>
-        <p>Phone: +91 9876543210</p>
+        <p>Phone: +91 8888888888</p>
         <p>Location: India</p>
       </div>
     </div>
