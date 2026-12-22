@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Featured Products</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      color: #333;
+      padding: 30px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 28px;
+    }
+
+    /* 2 columns on desktop */
+    .product-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    /* Card layout */
+    .product-card {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      display: flex;
+      overflow: hidden;
+    }
+
+    .product-card:hover {
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .product-image {
+      width: 180px;
+      min-height: 190px;
+      object-fit: cover;
+      background-color: #ddd;
+    }
+
+    .product-content {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+
+    .product-title {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .product-desc {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.4;
+      margin-bottom: 15px;
+    }
+
+    .product-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 12px;
+      border-top: 1px solid #eee;
+    }
+
+    .product-price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #111;
+    }
+
+    .buy-btn {
+      background-color: #2563eb;
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .buy-btn:hover {
+      background-color: #1d4ed8;
+    }
+
+    /* Tablet view: 1 column */
+    @media (max-width: 1024px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+        max-width: 700px;
+        margin: 0 auto;
+      }
+    }
+
+    /* Mobile view: stack image on top */
+    @media (max-width: 540px) {
+      .product-card {
+        flex-direction: column;
+      }
+
+      .product-image {
+        width: 100%;
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Featured Products</h1>
+
+    <div class="product-grid">
+      
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="C:\Users\mirge\Downloads\TEC mini project\Traditional Indian Crafts folder\Traditional Products.img\img.1.png" alt="Wireless Headphones" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Bengal hand made fan</h2>
+            <p class="product-desc">Elevate your home with the timeless artistry of this authentic Bengal hand fan, meticulously crafted and hand-printed with vibrant traditional motifs by skilled Indian artisans. Blending heritage craftsmanship with effortless summer comfort, this eco-friendly statement piece serves equally well as a breezy companion or an exquisite piece of cultural wall decor.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹1,100</span>
+           <a href="https://craftzone.in/hand-printed-fan-for-home-summer-hand-made-fan-multi-design-hand-made-fan-for-summer-hand-printed-fan-for-home/SKU0000003891" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="C:\Users\mirge\Downloads\TEC mini project\Traditional Indian Crafts folder\Traditional Products.img\img.2.png" alt="Minimalist Smart Watch" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Hand-Painted Bengali Wedding Kulo</h2>
+            <p class="product-desc">Celebrate sacred traditions with the timeless elegance of this hand-painted ceremonial kulo, adorned with intricate paisley and floral artistry against a rich crimson base. Meticulously crafted by skilled artisans, this heritage piece brings cultural splendor to wedding rituals, festive pujas, and curated home decor.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹700</span>
+            <a href="https://craftzone.in/handmade-biyer-kulo-for-weeing-hand-printed-biyer-kulo-handicraft-beautiful-design-biyer-kulo/SKU0000003907" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="C:\Users\mirge\Downloads\TEC mini project\Traditional Indian Crafts folder\Traditional Products.img\img.3.jpeg" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Multicolor Handcrafted Decorative Rajasthani Elephant Wall/Door Hanging Toran</h2>
+            <p class="product-desc">Infuse your living space with regal heritage using this handcrafted set of two Rajasthani elephant door hangings, intricately adorned with vibrant fabric work, faux pearls, and traditional embellishments. Symbolizing wisdom and good fortune, these artisan-crafted strings bring a welcoming, festive elegance to entrances, windows, or sacred prayer spaces.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹295</span>
+            <a href="https://www.ecraftindia.com/products/ecraftindia-rajasthani-elephant-door-hanging-home-decor-set-of-2" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <img src="C:\Users\mirge\Downloads\TEC mini project\Traditional Indian Crafts folder\Traditional Products.img\img.4.jpg" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Hand-Painted Aluminium Decorative Kettle</h2>
+            <p class="product-desc">Infuse your living space with vibrant cultural heritage through this hand-painted decorative aluminium kettle, meticulously adorned with traditional Santhal tribal folk art by rural women artisans. Lightweight, durable, and eco-friendly, this one-of-a-kind showpiece serves as a striking tabletop centerpiece or a meaningful, artisanal gift.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹899</span>
+            <a href="https://www.amazon.in/dp/B0BZDNSMFD?lv=shuf&social_share=cm_sw_r_cso_wa_apan_dp_H4RV8NYYH2YJFT62XGB7&channelId=704&ref_=cm_sw_r_cso_wa_apan_dp_H4RV8NYYH2YJFT62XGB7&plpRedirect=mhFallback&th=1" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card">
+        <img src="C:\Users\mirge\Downloads\TEC mini project\Traditional Indian Crafts folder\Traditional Products.img\img.5.webp" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Tote Sutraansh White Banjara Bag</h2>
+            <p class="product-desc">Elevate your everyday style with the Tote Sutraansh White Banjara Bag, a spacious, handcrafted masterpiece featuring intricate Khambadiya patchwork embroidery inspired by Rajasthan's rich heritage. Blending traditional artistry with modern versatility, this unique mixed-cotton tote effortlessly pairs with both ethnic and contemporary outfits for weddings, festive parties, or daily elegance.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹1,499</span>
+            <a href="https://rajasthanihaat.com/product/tote-sutraansh-white-banjara-bag/" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-card">
+        <img src="C:\Users\mirge\Downloads\TEC mini project\Traditional Indian Crafts folder\Traditional Products.img\img.6.png" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">'The Dancing Peacock' Hand Carved Spice Box With Spoon in Sheesham Wood</h2>
+            <p class="product-desc">Bring royal artistry to your kitchen with this handcrafted Sheesham wood spice box, intricately hand-carved with majestic peacock feather motifs and finished in a rich, oil-based natural sheen. Featuring seven generous 120 ml compartments and a matching wooden spoon, this heirloom-quality organizer seamlessly stores aromatic spices or cherished keepsakes with timeless elegance.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹2,539</span>
+            <a href="https://exclusivelane.com/collections/spice-boxes/products/the-dancing-peacock-hand-carved-spice-box-with-spoon-in-sheesham-wood-7-partitions-120-ml-each-el-005-1117" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+       
+      <!-- Product 7 -->
+      <div class="product-card">
+        <img src="C:\Users\mirge\Downloads\TEC mini project\Traditional Indian Crafts folder\Traditional Products.img\img.7.jpg" alt="bullock-cart" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Handcrafted Wooden & Bamboo Bullock Cart</h2>
+            <p class="product-desc">Celebrate the nostalgic charm of rural Indian heritage with this intricately handcrafted wood and bamboo bullock cart showpiece, featuring hand-carved oxen and traditional painted folk figures. Sustainably crafted by skilled Bankura artisans with a smooth natural finish, this vintage miniature brings warmth and cultural character to bookshelves, office desks, or festive gift hampers.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹359</span>
+           <a href="https://www.amazon.in/dp/B0GWQDNS2V?lv=shuf&social_share=cm_sw_r_cso_wa_apan_dp_P1NVYKV3PVGBHEB9DH3F&channelId=704&ref_=cm_sw_r_cso_wa_apan_dp_P1NVYKV3PVGBHEB9DH3F&plpRedirect=mhFallback" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="product-card">
+        <img src="C:\Users\mirge\Downloads\TEC mini project\Traditional Indian Crafts folder\Traditional Products.img\img.8.png" alt="Mirror" class="product-image">
+        <div class="product-content">
+          <div>
+            <h2 class="product-title">Aranmula Mirror</h2>
+            <p class="product-desc">Experience centuries-old metallurgical mastery with this authentic handheld metal mirror, meticulously cast from a secret copper-tin alloy and hand-polished for days to achieve a crystal-clear, front-surface reflection. Believed to bring prosperity and auspicious energy into the home, this GI-tagged heirloom piece stands as an extraordinary treasure of traditional Indian craftsmanship.</p>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹4,100</span>
+            <a href="https://aranmulakannadi.net/products/aranmula-kannadi-ams1202" class="buy-btn" target="_blank">Click Here to Buy</a>
+          </div>
+        </div>
+
+
+      
+    </div>
+  </div>
+
+</body>
+</html>
