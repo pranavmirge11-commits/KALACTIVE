@@ -32,7 +32,7 @@ document.getElementById('footer-placeholder').innerHTML = `
         <ul>
           <li><a href="#">My Account</a></li>
           <li><a href="#">My Orders</a></li>
-          <li><a href="Kalactive Return Policy (1).pdf">Return Policy</a></li>
+          <li><a href="Kalactive Return Policy (2).pdf">Return Policy</a></li>
           <li><a href="#contact">Contact Us</a></li>
         </ul>
       </div>
