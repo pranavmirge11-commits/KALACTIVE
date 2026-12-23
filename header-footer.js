@@ -32,13 +32,13 @@ document.getElementById('footer-placeholder').innerHTML = `
         <ul>
           <li><a href="#">My Account</a></li>
           <li><a href="#">My Orders</a></li>
-          <li><a href="#">Return Policy</a></li>
+          <li><a href="Kalactive Return Policy (1).pdf">Return Policy</a></li>
           <li><a href="#contact">Contact Us</a></li>
         </ul>
       </div>
       <div class="contact">
         <h3>Contact Us</h3>
-        <p>Email: support@callactive.com</p>
+        <p>Email: support@kalactive.com</p>
         <p>Phone: +91 8888888888</p>
         <p>Location: India</p>
       </div>
